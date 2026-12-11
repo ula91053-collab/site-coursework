@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Интернет-магазин мебели</title>
+    <!-- шрифт Montserrat из Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="center header__wrap">
+            <a href="index.html" class="header__logo">Интерьер.</a>
+            <input class="header__search" type="text" placeholder="Поиск...">
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__menu-item"><a class="header__link" href="catalog.html">Каталог</a></li>
+                    <li class="header__menu-item"><a class="header__link" href="cart.html">Корзина</a></li>
+                </ul>
+            </nav>
+
+            <!-- Мобильное меню с иконками -->
+            <div class="header__mobile-menu">
+                <a href="#" aria-label="Поиск"><img src="img/mobile_search.svg" alt="Поиск"></a>
+                <a href="catalog.html" aria-label="Каталог"><img src="img/mobile_catalog.svg" alt="Каталог"></a>
+                <a href="cart.html" aria-label="Корзина"><img src="img/mobile_cart.svg" alt="Корзина"></a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="promo">
+            <div class="center promo__content">
+                <h1 class="promo__title">Все, чего<br>заслуживает ваш дом</h1>
+                <p class="promo__text">Наша мебель — ваше отражение</p>
+                <a class="promo__link" href="catalog.html">Перейти в каталог</a>
+            </div>
+        </section>
+        <!-- Блок: мебель для... -->
+        <section class="categories center">
+            <h2 class="categories__title">Мебель для ...</h2>
+            <div class="categories__grid">
+                <div class="categories__item categories__item_large">
+                    <img src="img/for_rest.png" alt="Для отдыха" class="categories__img">
+                    <span class="categories__name">отдыха</span>
+                </div>
+                <div class="categories__item categories__item_large">
+                    <img src="img/for_work.png" alt="Для работы" class="categories__img">
+                    <span class="categories__name">работы</span>
+                </div>
+                <div class="categories__item">
+                    <img src="img/for_kitchen.png" alt="Кухни" class="categories__img">
+                    <span class="categories__name">кухни</span>
+                </div>
+                <div class="categories__item">
+                    <img src="img/for_nursery.png" alt="Детской" class="categories__img">
+                    <span class="categories__name">детской</span>
+                </div>
+                <div class="categories__item">
+                    <img src="img/for_bathroom.png" alt="Ванной" class="categories__img">
+                    <span class="categories__name">ванной</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Блок: специальные предложения -->
+        <section class="offers center">
+            <h2 class="offers__title">Специальные предложения</h2>
+            <div class="offers__grid">
+                <!-- Карточка 1 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_voda.png" alt="Люстра VODA">
+                    <h3 class="product-card__title">Люстра VODA</h3>
+                    <p class="product-card__desc">Основание из полированной нержавеющей стали, придает оригинальный
+                        парящий эффект.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">45 000 руб.</span>
+                        <span class="product-card__price product-card__price_old">67 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 2 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_ronald.png" alt="Диван RONALD">
+                    <h3 class="product-card__title">Диван RONALD</h3>
+                    <p class="product-card__desc">Модель отличается простотой линий и форм, отсутствием лишних деталей
+                        декора.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">156 000 руб.</span>
+                        <span class="product-card__price product-card__price_old">198 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 3 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_vent.png" alt="Комод VENT">
+                    <h3 class="product-card__title">Комод VENT</h3>
+                    <p class="product-card__desc">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">34 000 руб.</span>
+                        <span class="product-card__price product-card__price_old">45 000 руб.</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Блок: каталог товаров -->
+        <section class="offers center">
+            <h2 class="offers__title">Каталог товаров</h2>
+            <div class="offers__grid">
+                <!-- Карточка 1 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_tatran.png" alt="Кровать TATRAN">
+                    <h3 class="product-card__title">Кровать TATRAN</h3>
+                    <p class="product-card__desc">Основание из полированной нержавеющей стали, придает оригинальный
+                        парящий эффект.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">120 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 2 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_vilora.png" alt="Кресло VILORA">
+                    <h3 class="product-card__title">Кресло VILORA</h3>
+                    <p class="product-card__desc">Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и
+                        приятная на ощупь ткань.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">21 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 3 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_menu.png" alt="Стол MENU">
+                    <h3 class="product-card__title">Стол MENU</h3>
+                    <p class="product-card__desc">Для того чтобы трапезничать было приятно, необходим правильный
+                        обеденный стол.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">34 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 4 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_askesta.png" alt="Кресло ASKESTA">
+                    <h3 class="product-card__title">Кресло ASKESTA</h3>
+                    <p class="product-card__desc">Высокоэластичный пенополиуретан в начинке кресла надежен и долговечен.
+                    </p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">68 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 5 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_norman.png" alt="Стол NORMAN">
+                    <h3 class="product-card__title">Стол NORMAN</h3>
+                    <p class="product-card__desc">Прекрасно переносит солнечные лучи, перепады влажности и любые осадки.
+                    </p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">40 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 6 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_nastan.png" alt="Диван NASTAN">
+                    <h3 class="product-card__title">Диван NASTAN</h3>
+                    <p class="product-card__desc">Модель отличается простотой линий и форм, отсутствием лишних деталей
+                        декора.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">80 000 руб.</span>
+                    </div>
+                </article>
+            </div>
+            <a href="catalog.html" class="catalog-link-bottom">Перейти в каталог</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="center footer__wrap">
+            <div class="footer__logo-block">
+                <span class="footer__logo-text">Интерьер.</span>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__title">Меню</h4>
+                <nav class="footer__nav">
+                    <ul class="footer__menu">
+                        <li><a class="footer__link" href="index.html">Главная</a></li>
+                        <li><a class="footer__link" href="catalog.html">Каталог</a></li>
+                        <li><a class="footer__link" href="cart.html">Корзина</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__title">Контакты</h4>
+                <div class="footer__contacts-list">
+                    <a class="footer__link" href="tel:+79088008080">+7 908 800 80 80</a>
+                    <a class="footer__link" href="mailto:help@interier.com">help@interier.com</a>
+                    <div class="footer__socials">
+                        <a class="footer__social-link" href="#"><img src="img/vk.svg" alt="VK"></a>
+                        <a class="footer__social-link" href="#"><img src="img/telegram.svg" alt="Telegram"></a>
+                        <a class="footer__social-link" href="#"><img src="img/dzen.svg" alt="Дзен"></a>
+                    </div>
+                </div>
+            </div>
+            <form class="subscribe-form">
+                <p class="subscribe-form__text">Получайте наши новости и обновления</p>
+                <div class="subscribe-form__row">
+                    <input class="subscribe-form__input" type="email" placeholder="Ваш email">
+                    <button class="subscribe-form__button" type="button">Подписаться</button>
+                </div>
+            </form>
+        </div>
+    </footer>
+</body>
+
+</html>
