@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — Интернет-магазин мебели</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="center header__wrap">
+            <a href="index.html" class="header__logo">Интерьер.</a>
+            <input class="header__search" type="text" placeholder="Поиск...">
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__menu-item"><a class="header__link" href="index.html">Главная</a></li>
+                    <li class="header__menu-item"><a class="header__link" href="catalog.html">Каталог</a></li>
+                    <li class="header__menu-item"><a class="header__link" href="cart.html">Корзина</a></li>
+                </ul>
+            </nav>
+
+            <!-- Мобильное меню с иконками -->
+            <div class="header__mobile-menu">
+                <a href="#" aria-label="Поиск"><img src="img/mobile_search.svg" alt="Поиск"></a>
+                <a href="catalog.html" aria-label="Каталог"><img src="img/mobile_catalog.svg" alt="Каталог"></a>
+                <a href="cart.html" aria-label="Корзина"><img src="img/mobile_cart.svg" alt="Корзина"></a>
+            </div>
+
+        </div>
+    </header>
+
+
+
+    <!-- отступ сверху, чтобы контент не залезал под шапку -->
+    <section class="promo promo_catalog">
+        <div class="center promo__content">
+            <h1 class="promo__title">Каталог</h1>
+        </div>
+    </section>
+
+    <!-- Ограничитель .center только для контента ниже -->
+    <main class="center catalog-page-content">
+
+
+        <!-- Блок: хлебные крошки и сортировка -->
+        <div class="catalog-controls">
+            <nav class="breadcrumbs">
+                <a href="index.html" class="breadcrumbs__link">Главная</a> /
+                <span class="breadcrumbs__current">Каталог товаров</span>
+            </nav>
+
+            <!-- обертку для кнопок, чтобы они были справа -->
+            <div class="catalog-filters">
+
+                <div class="filter-wrap">
+                    <button class="catalog-btn-filter" type="button">Фильтрация</button>
+
+                    <!-- Всплывающая форма фильтрации -->
+                    <form class="filter-form filter-form_hidden" method="get" action="#">
+                        <div class="filter-form__content">
+
+                            <!-- Левая колонка формы -->
+                            <div class="filter-form__col">
+                                <!-- 1. Сроки доставки -->
+                                <fieldset class="filter-fieldset">
+                                    <legend class="filter-legend">Сроки доставки</legend>
+                                    <div class="filter-radio">
+                                        <input class="filter-radio__input" type="radio" id="delivery-any"
+                                            name="delivery" value="any" checked>
+                                        <label class="filter-radio__label" for="delivery-any">Неважно</label>
+                                    </div>
+                                    <div class="filter-radio">
+                                        <input class="filter-radio__input" type="radio" id="delivery-today"
+                                            name="delivery" value="today">
+                                        <label class="filter-radio__label" for="delivery-today">Сегодня</label>
+                                    </div>
+                                    <div class="filter-radio">
+                                        <input class="filter-radio__input" type="radio" id="delivery-tomorrow"
+                                            name="delivery" value="tomorrow">
+                                        <label class="filter-radio__label" for="delivery-tomorrow">Завтра</label>
+                                    </div>
+                                    <div class="filter-radio">
+                                        <input class="filter-radio__input" type="radio" id="delivery-3days"
+                                            name="delivery" value="3days">
+                                        <label class="filter-radio__label" for="delivery-3days">До 3 дней</label>
+                                    </div>
+                                    <div class="filter-radio">
+                                        <input class="filter-radio__input" type="radio" id="delivery-7days"
+                                            name="delivery" value="7days">
+                                        <label class="filter-radio__label" for="delivery-7days">До 7 дней</label>
+                                    </div>
+                                </fieldset>
+
+                                <!-- 2. Ползунок цены -->
+                                <fieldset class="filter-fieldset">
+                                    <legend class="filter-legend">Цена</legend>
+                                    <div class="filter-range">
+                                        <span class="filter-range__text">от 0 руб. до 100000 руб.</span>
+                                        <div class="filter-range__slider">
+                                            <input class="filter-range__input" type="range" min="0" max="100000"
+                                                value="0">
+                                            <input class="filter-range__input" type="range" min="0" max="100000"
+                                                value="100000">
+                                        </div>
+                                    </div>
+                                </fieldset>
+
+                                <!-- 3. Чекбоксы: цвет -->
+                                <fieldset class="filter-fieldset">
+                                    <legend class="filter-legend">Цвет</legend>
+                                    <div class="filter-colors">
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-white"
+                                                name="color" value="white">
+                                            <label class="color-checkbox__label color-checkbox__label_white"
+                                                for="color-white"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-black"
+                                                name="color" value="black">
+                                            <label class="color-checkbox__label color-checkbox__label_black"
+                                                for="color-black"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-gray"
+                                                name="color" value="gray">
+                                            <label class="color-checkbox__label color-checkbox__label_gray"
+                                                for="color-gray"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-red"
+                                                name="color" value="red">
+                                            <label class="color-checkbox__label color-checkbox__label_red"
+                                                for="color-red"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-orange"
+                                                name="color" value="orange" checked>
+                                            <label class="color-checkbox__label color-checkbox__label_orange"
+                                                for="color-orange"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-yellow"
+                                                name="color" value="yellow" checked>
+                                            <label class="color-checkbox__label color-checkbox__label_yellow"
+                                                for="color-yellow"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-green"
+                                                name="color" value="green">
+                                            <label class="color-checkbox__label color-checkbox__label_green"
+                                                for="color-green"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-cyan"
+                                                name="color" value="cyan">
+                                            <label class="color-checkbox__label color-checkbox__label_cyan"
+                                                for="color-cyan"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-blue"
+                                                name="color" value="blue">
+                                            <label class="color-checkbox__label color-checkbox__label_blue"
+                                                for="color-blue"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-indigo"
+                                                name="color" value="indigo">
+                                            <label class="color-checkbox__label color-checkbox__label_indigo"
+                                                for="color-indigo"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-purple"
+                                                name="color" value="purple">
+                                            <label class="color-checkbox__label color-checkbox__label_purple"
+                                                for="color-purple"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-lilac"
+                                                name="color" value="lilac" checked>
+                                            <label class="color-checkbox__label color-checkbox__label_lilac"
+                                                for="color-lilac"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-pink"
+                                                name="color" value="pink">
+                                            <label class="color-checkbox__label color-checkbox__label_pink"
+                                                for="color-pink"></label>
+                                        </div>
+                                        <div class="color-checkbox">
+                                            <input class="color-checkbox__input" type="checkbox" id="color-hotpink"
+                                                name="color" value="hotpink">
+                                            <label class="color-checkbox__label color-checkbox__label_hotpink"
+                                                for="color-hotpink"></label>
+                                        </div>
+                                    </div>
+                                </fieldset>
+                            </div>
+
+                            <!-- правая колока формы -->
+                            <div class="filter-form__col">
+                                <!-- 4. Чекбоксы: Тип комнаты -->
+                                <fieldset class="filter-fieldset">
+                                    <legend class="filter-legend">Тип комнаты</legend>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-kitchen"
+                                            name="room" value="kitchen" checked>
+                                        <label class="filter-checkbox__label" for="room-kitchen">Кухня и
+                                            столовая</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-bath" name="room"
+                                            value="bath" checked>
+                                        <label class="filter-checkbox__label" for="room-bath">Ванная комната</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-kids" name="room"
+                                            value="kids">
+                                        <label class="filter-checkbox__label" for="room-kids">Детская комната</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-office"
+                                            name="room" value="office">
+                                        <label class="filter-checkbox__label" for="room-office">Домашний офис</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-living"
+                                            name="room" value="living">
+                                        <label class="filter-checkbox__label" for="room-living">Гостиная</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-hall" name="room"
+                                            value="hall">
+                                        <label class="filter-checkbox__label" for="room-hall">Прихожая</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-bedroom"
+                                            name="room" value="bedroom">
+                                        <label class="filter-checkbox__label" for="room-bedroom">Спальня</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-wardrobe"
+                                            name="room" value="wardrobe">
+                                        <label class="filter-checkbox__label" for="room-wardrobe">Гардероб</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-country"
+                                            name="room" value="country">
+                                        <label class="filter-checkbox__label" for="room-country">Дача</label>
+                                    </div>
+                                    <div class="filter-checkbox">
+                                        <input class="filter-checkbox__input" type="checkbox" id="room-light"
+                                            name="room" value="light">
+                                        <label class="filter-checkbox__label" for="room-light">Свет</label>
+                                    </div>
+                                </fieldset>
+                            </div>
+                        </div>
+
+                        <div class="filter-form__footer">
+                            <button class="filter-form__submit" type="submit">Применить</button>
+                        </div>
+                    </form>
+                </div> <!-- Закрытие filter-wrap -->
+
+                <select class="catalog-select">
+                    <option value="popular">По популярности</option>
+                    <option value="new">Порядок: сперва новые</option>
+                </select>
+            </div> <!-- Закрытие catalog-filters -->
+        </div> <!-- Закрытие catalog-controls -->
+
+
+
+        <div class="offers">
+
+            <div class="offers__grid">
+                <!-- Карточка 1 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_tatran2.png" alt="Кровать TATRAN">
+                    <h2 class="product-card__title">Кровать TATRAN</h2>
+                    <p class="product-card__desc">Основание из полированной нержавеющей стали, придает оригинальный
+                        парящий эффект.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">120 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 2 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_vilora.png" alt="Кресло VILORA">
+                    <h2 class="product-card__title">Кресло VILORA</h2>
+                    <p class="product-card__desc">Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и
+                        приятная на ощупь ткань.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">21 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 3 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_menu2.png" alt="Стол MENU">
+                    <h2 class="product-card__title">Стол MENU</h2>
+                    <p class="product-card__desc">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">34 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 4 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_askesta2.png" alt="Диван ASKESTA">
+                    <h2 class="product-card__title">Диван ASKESTA</h2>
+                    <p class="product-card__desc">Благодаря защелкивающемуся механизму диван легко раскладывается в
+                        комфортную кровать.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">68 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 5 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_lunar2.png" alt="Кресло LUNAR">
+                    <h2 class="product-card__title">Кресло LUNAR</h2>
+                    <p class="product-card__desc">Прекрасно переносит солнечные лучи, перепады влажности и любые осадки.
+                    </p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">40 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 6 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_nastan2.png" alt="Шкаф Nastan">
+                    <h2 class="product-card__title">Шкаф Nastan</h2>
+                    <p class="product-card__desc">Мебель может быть оснащена разнообразными системами подсветки.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">80 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 7 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_tatran2.png" alt="Кровать TATRAN">
+                    <h2 class="product-card__title">Кровать TATRAN</h2>
+                    <p class="product-card__desc">Основание из полированной нержавеющей стали, придает оригинальный
+                        парящий эффект.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">120 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 8 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_vilora.png" alt="Кресло VILORA">
+                    <h2 class="product-card__title">Кресло VILORA</h2>
+                    <p class="product-card__desc">Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и
+                        приятная на ощупь ткань.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">21 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 9 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_menu2.png" alt="Стол MENU">
+                    <h2 class="product-card__title">Стол MENU</h2>
+                    <p class="product-card__desc">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">34 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 10 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_askesta2.png" alt="Диван ASKESTA">
+                    <h2 class="product-card__title">Диван ASKESTA</h2>
+                    <p class="product-card__desc">Благодаря защелкивающемуся механизму диван легко раскладывается в
+                        комфортную кровать.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">68 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 11 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_lunar2.png" alt="Кресло LUNAR">
+                    <h2 class="product-card__title">Кресло LUNAR</h2>
+                    <p class="product-card__desc">Прекрасно переносит солнечные лучи, перепады влажности и любые осадки.
+                    </p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">40 000 руб.</span>
+                    </div>
+                </article>
+                <!-- Карточка 12 -->
+                <article class="product-card">
+                    <img class="product-card__image" src="img/product_nastan2.png" alt="Шкаф Nastan">
+                    <h2 class="product-card__title">Шкаф Nastan</h2>
+                    <p class="product-card__desc">Мебель может быть оснащена разнообразными системами подсветки.</p>
+                    <div class="product-card__prices">
+                        <span class="product-card__price product-card__price_new">80 000 руб.</span>
+                    </div>
+                </article>
+            </div>
+
+
+            <!-- Текстовая кнопка в центре -->
+            <div class="catalog-more-wrap">
+                <a href="#" class="catalog-more-link">Показать ещё</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="center footer__wrap">
+            <div class="footer__logo-block">
+                <span class="footer__logo-text">Интерьер.</span>
+            </div>
+            <div class="footer__section">
+                <h3 class="footer__title">Меню</h3>
+                <nav class="footer__nav">
+                    <ul class="footer__menu">
+                        <li><a class="footer__link" href="index.html">Главная</a></li>
+                        <li><a class="footer__link" href="catalog.html">Каталог</a></li>
+                        <li><a class="footer__link" href="cart.html">Корзина</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer__section">
+                <h3 class="footer__title">Контакты</h3>
+                <div class="footer__contacts-list">
+                    <a class="footer__link" href="tel:+79088008080">+7 908 800 80 80</a>
+                    <a class="footer__link" href="mailto:help@interier.com">help@interier.com</a>
+                    <div class="footer__socials">
+                        <a class="footer__social-link" href="#"><img src="img/vk.svg" alt="VK"></a>
+                        <a class="footer__social-link" href="#"><img src="img/telegram.svg" alt="Telegram"></a>
+                        <a class="footer__social-link" href="#"><img src="img/dzen.svg" alt="Дзен"></a>
+                    </div>
+                </div>
+            </div>
+            <form class="subscribe-form">
+                <p class="subscribe-form__text">Получайте наши новости и обновления</p>
+                <div class="subscribe-form__row">
+                    <input class="subscribe-form__input" type="email" placeholder="Ваш email">
+                    <button class="subscribe-form__button" type="button">Подписаться</button>
+                </div>
+            </form>
+        </div>
+    </footer>
+    <script>
+        const filterBtn = document.querySelector('.catalog-btn-filter');
+        const filterForm = document.querySelector('.filter-form');
+
+        // при клике на кнопку окно фильтрации будет плавно закрываться и открываться снова
+        filterBtn.addEventListener('click', function () {
+            filterForm.classList.toggle('filter-form_hidden');
+        });
+    </script>
+</body>
+
+</html>
